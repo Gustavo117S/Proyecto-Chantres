@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro | TIB</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(255,255,255,.18),rgba(255,255,255,.18)),
+    url('https://www.technologicalib.com/resources/images/fondo_2.png')
+    center center/cover no-repeat fixed;
+    padding:40px 20px;
+}
+
+.wrapper{
+    max-width:1150px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:420px 1fr;
+    gap:30px;
+}
+
+/* PANEL IZQUIERDO */
+.side{
+    background:#0d3f6b;
+    color:white;
+    border-radius:22px;
+    padding:45px 35px;
+    box-shadow:0 20px 45px rgba(0,0,0,.20);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    text-align:center;
+}
+
+.side img{
+    width:120px;
+    margin:auto;
+    margin-bottom:25px;
+}
+
+.side h1{
+    font-size:34px;
+    margin-bottom:18px;
+}
+
+.side p{
+    line-height:1.7;
+    opacity:.95;
+    margin-bottom:30px;
+}
+
+.features{
+    text-align:left;
+    margin-top:10px;
+}
+
+.features div{
+    margin-bottom:14px;
+    background:rgba(255,255,255,.10);
+    padding:12px 14px;
+    border-radius:10px;
+}
+
+.features i{
+    margin-right:8px;
+    color:#8ec0d6;
+}
+
+/* FORMULARIO */
+.form-card{
+    background:white;
+    border-radius:22px;
+    padding:40px;
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+}
+
+.form-card h2{
+    text-align:center;
+    color:#0d3f6b;
+    font-size:34px;
+    margin-bottom:8px;
+}
+
+.form-card p{
+    text-align:center;
+    color:#777;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+.full{
+    grid-column:1 / -1;
+}
+
+.group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+    color:#0d3f6b;
+}
+
+.input-box{
+    position:relative;
+}
+
+.input-box i{
+    position:absolute;
+    top:15px;
+    left:14px;
+    color:#5F8FA6;
+}
+
+.input-box input,
+.input-box select{
+    width:100%;
+    padding:14px 14px 14px 44px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    transition:.3s;
+}
+
+.input-box input:focus,
+.input-box select:focus{
+    border-color:#0d3f6b;
+    box-shadow:0 0 0 3px rgba(13,63,107,.12);
+}
+
+.password-meter{
+    height:7px;
+    background:#eee;
+    border-radius:20px;
+    margin-top:8px;
+    overflow:hidden;
+}
+
+.password-meter span{
+    display:block;
+    width:70%;
+    height:100%;
+    background:#5F8FA6;
+}
+
+.check{
+    margin-top:22px;
+    font-size:14px;
+    color:#555;
+}
+
+.check a{
+    color:#0d3f6b;
+    text-decoration:none;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    margin-top:30px;
+}
+
+.btn{
+    flex:1;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cancel{
+    background:#e7e7e7;
+    color:#333;
+}
+
+.cancel:hover{
+    background:#d8d8d8;
+}
+
+.save{
+    background:#0d3f6b;
+    color:white;
+}
+
+.save:hover{
+    background:#082a47;
+}
+
+.footer{
+    margin-top:20px;
+    text-align:center;
+    color:#888;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:980px){
+    .wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+    <!-- PANEL IZQUIERDO -->
+    <div class="side">
+
+        <img src="https://www.technologicalib.com/resources/images/tib_logo_white4.png">
+
+        <h1>Únete a TIB</h1>
+
+        <p>
+            Registra tu cuenta y accede a herramientas de crecimiento,
+            diagnósticos empresariales y consultoría inteligente.
+        </p>
+
+        <div class="features">
+            <div><i class="fas fa-chart-line"></i> Reportes y análisis</div>
+            <div><i class="fas fa-user-tie"></i> Consultoría profesional</div>
+            <div><i class="fas fa-shield-alt"></i> Seguridad de datos</div>
+            <div><i class="fas fa-rocket"></i> Escala tu empresa</div>
+        </div>
+
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="form-card">
+
+        <h2>Crear Cuenta</h2>
+        <p>Completa tus datos para comenzar</p>
+
+        <form>
+
+            <div class="grid">
+
+                <div class="group">
+                    <label>Nombre</label>
+                    <div class="input-box">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Nombre">
+                    </div>
+                </div>
+
+                <div class="group">
+                    <label>Apellidos</label>
+                    <div class="input-box">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Apellidos">
+                    </div>
+                </div>
+
+                <div class="group full">
+                    <label>Correo electrónico</label>
+                    <div class="input-box">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="correo@empresa.com">
+                    </div>
+                </div>
+<!-- AGREGA ESTE BLOQUE dentro del <div class="grid">, preferentemente después del correo -->
+
+<div class="group full">
+    <label>Tipo de cuenta</label>
+    <div class="input-box">
+        <i class="fas fa-users-cog"></i>
+        <select>
+            <option value="">Selecciona una opción</option>
+            <option value="usuario">Usuario</option>
+            <option value="empresa">Empresa</option>
+            <option value="consultor">Consultor</option>
+        </select>
+    </div>
+</div>
+                <div class="group">
+                    <label>Empresa</label>
+                    <div class="input-box">
+                        <i class="fas fa-building"></i>
+                        <input type="text" placeholder="Nombre de empresa">
+                    </div>
+                </div>
+
+                <div class="group">
+                    <label>Teléfono</label>
+                    <div class="input-box">
+                        <i class="fas fa-phone"></i>
+                        <input type="text" placeholder="Número telefónico">
+                    </div>
+                </div>
+
+                <div class="group">
+                    <label>Contraseña</label>
+                    <div class="input-box">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="********">
+                    </div>
+                    <div class="password-meter">
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <label>Confirmar contraseña</label>
+                    <div class="input-box">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="********">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="check">
+    <label>
+        <input type="checkbox" required>
+        Acepto el 
+        <a href="aviso de priv.html" class="link-btn">Aviso de privacidad</a> 
+        y los 
+        <a href="terminos.html" class="link-btn">Términos</a>
+    </label>
+</div>
+
+<style>
+.link-btn{
+    color:#0f4c81;
+    font-weight:600;
+    text-decoration:none;
+    padding:4px 8px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.link-btn:hover{
+    background:#0f4c81;
+    color:white;
+    text-decoration:none;
+}
+</style>
+
+            <div class="buttons">
+                <button type="button" class="btn cancel">
+                    <i class="fas fa-times-circle"></i> Cancelar
+                </button>
+
+                <button type="submit" class="btn save">
+                    <i class="fas fa-user-plus"></i> Registrarme
+                </button>
+            </div>
+
+        </form>
+
+        <div class="footer">
+            © 2026 Technological Intelligence Business
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

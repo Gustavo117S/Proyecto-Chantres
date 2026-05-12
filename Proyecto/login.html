@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acceso Plataforma | TIB</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(255,255,255,.15),rgba(255,255,255,.15)),
+    url('https://www.technologicalib.com/resources/images/fondo_1.png') center center/cover no-repeat fixed;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+/* CONTENEDOR GENERAL */
+.wrapper{
+    width:100%;
+    max-width:1100px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+/* PANEL IZQUIERDO */
+.left-panel{
+    background:#0d3f6b;
+    color:white;
+    border-radius:18px;
+    padding:50px 40px;
+    box-shadow:0 20px 40px rgba(0,0,0,.20);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;   /* centra vertical */
+    align-items:center;       /* centra horizontal */
+    text-align:center;        /* centra texto */
+}
+.left-panel img{
+    width:130px;
+    margin-bottom:20px;
+}
+
+.left-panel h1{
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.left-panel p{
+    font-size:16px;
+    line-height:1.6;
+    margin-bottom:30px;
+    max-width:420px;
+}
+
+.left-panel a{
+    display:inline-block;
+    background:#5F8FA6;
+    color:white;
+    text-decoration:none;
+    padding:14px 24px;
+    border-radius:10px;
+    font-weight:bold;
+    width:100%;
+    max-width:420px;
+}
+
+.left-panel a:hover{
+    transform:translateY(-2px);
+    background:#78a7bd;
+}
+
+/* PANEL DERECHO */
+.right-panel{
+    background:white;
+    border-radius:18px;
+    padding:45px;
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+}
+
+.right-panel h2{
+    text-align:center;
+    color:#0d3f6b;
+    margin-bottom:30px;
+    font-size:30px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+    color:#0d3f6b;
+}
+
+.input-box{
+    position:relative;
+}
+
+.input-box i{
+    position:absolute;
+    top:16px;
+    left:15px;
+    color:#5F8FA6;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px 14px 14px 45px;
+    border:1px solid #d8d8d8;
+    border-radius:10px;
+    outline:none;
+    transition:.3s;
+}
+
+.input-box input:focus{
+    border-color:#0d3f6b;
+    box-shadow:0 0 0 3px rgba(13,63,107,.12);
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:15px 0 25px;
+    font-size:14px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#0d3f6b;
+}
+
+.login-btn{
+    width:100%;
+    border:none;
+    background:#0d3f6b;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#082b49;
+}
+
+.footer-text{
+    margin-top:20px;
+    text-align:center;
+    color:#777;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .left-panel{
+        text-align:center;
+        align-items:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <!-- PANEL IZQUIERDO -->
+    <div class="left-panel">
+        <img src="imagen/TIN BLANCO SIN FONDO.png">
+
+        <h1>Bienvenido</h1>
+
+        <p>
+            "TIN: Un experto para cada área, una solución para tu negocio."
+        </p>
+
+        
+
+<a href="registro.html" class="btn secondary-btn">
+    <i class="fas fa-user-plus"></i> Crear cuenta
+</a>
+    </div>
+
+    <!-- PANEL DERECHO -->
+    <div class="right-panel">
+
+        <h2>Iniciar Sesión</h2>
+
+       <!-- REEMPLAZA SOLO ESTA PARTE -->
+
+<form action="index.html">
+
+    <div class="input-group">
+        <label>Usuario</label>
+        <div class="input-box">
+            <i class="fas fa-user"></i>
+            <input type="text" placeholder="Ingresa tu usuario">
+        </div>
+    </div>
+
+    <div class="input-group">
+        <label>Contraseña</label>
+        <div class="input-box">
+            <i class="fas fa-lock"></i>
+            <input type="password" placeholder="********">
+        </div>
+    </div>
+
+    <div class="options">
+        <label>
+            <input type="checkbox"> Recordarme
+        </label>
+
+        <a href="#">¿Olvidaste tu contraseña?</a>
+    </div>
+
+    <button type="submit" class="login-btn">
+        <i class="fas fa-sign-in-alt"></i> Entrar al Sistema
+    </button>
+
+</form>
+
+        <div class="footer-text">
+            © 2026 Technological Intelligence Business
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

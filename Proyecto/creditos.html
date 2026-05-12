@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Créditos | TIB</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef2f7;
+    color:#111827;
+}
+
+/* HEADER */
+.topbar{
+    background:linear-gradient(90deg,#0d3f6b,#14558e);
+    color:white;
+    padding:18px 35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.topbar h1{
+    font-size:24px;
+}
+
+.topbar a{
+    color:white;
+    text-decoration:none;
+    background:rgba(255,255,255,.15);
+    padding:10px 16px;
+    border-radius:10px;
+}
+
+/* CONTENEDOR */
+.container{
+    max-width:1250px;
+    margin:auto;
+    padding:35px 25px;
+}
+
+/* SALDO */
+.balance{
+    background:white;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 12px 28px rgba(0,0,0,.08);
+    margin-bottom:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.balance h2{
+    color:#0d3f6b;
+    font-size:24px;
+    margin-bottom:8px;
+}
+
+.balance h1{
+    font-size:48px;
+    color:#16a34a;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:18px;
+    padding:28px;
+    box-shadow:0 12px 28px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#0d3f6b;
+    margin-bottom:20px;
+}
+
+/* PLANES */
+.plans{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.plan{
+    border:1px solid #e5e7eb;
+    border-radius:14px;
+    padding:22px;
+    transition:.3s;
+}
+
+.plan:hover{
+    transform:translateY(-4px);
+    border-color:#0d3f6b;
+}
+
+.plan h4{
+    margin-bottom:8px;
+    font-size:22px;
+}
+
+.plan p{
+    color:#6b7280;
+    margin-bottom:15px;
+}
+
+.price{
+    font-size:30px;
+    color:#16a34a;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#0d3f6b;
+    color:white;
+    padding:12px 18px;
+    border-radius:10px;
+}
+
+.btn:hover{
+    background:#082b49;
+}
+
+/* PAGOS */
+.pay-item{
+    background:#f8fafc;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:14px;
+    border:1px solid #e5e7eb;
+}
+
+.pay-item i{
+    color:#0d3f6b;
+    margin-right:10px;
+}
+
+/* CTA */
+.cta{
+    margin-top:25px;
+    background:linear-gradient(90deg,#0d3f6b,#14558e);
+    color:white;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+}
+
+.cta h3{
+    margin-bottom:12px;
+}
+
+.cta a{
+    display:inline-block;
+    margin-top:12px;
+    background:white;
+    color:#0d3f6b;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+/* RESPONSIVE */
+@media(max-width:950px){
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .plans{
+        grid-template-columns:1fr;
+    }
+
+    .balance{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+}
+
+<!-- AGREGA ESTE CSS DENTRO DE <style> -->
+
+.plan{
+    position:relative;
+    overflow:hidden;
+}
+
+.plan-details{
+    position:absolute;
+    inset:0;
+    background:rgba(13,63,107,.96);
+    color:white;
+    padding:22px;
+    border-radius:14px;
+    opacity:0;
+    visibility:hidden;
+    transition:.35s ease;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.plan:hover .plan-details{
+    opacity:1;
+    visibility:visible;
+}
+
+.plan-details h5{
+    margin-bottom:12px;
+    font-size:18px;
+}
+
+.plan-details ul{
+    padding-left:18px;
+    line-height:1.8;
+    font-size:14px;
+}
+
+.plan-details li{
+    margin-bottom:4px;
+}
+<!-- AGREGA ESTE CSS -->
+
+.grid{
+    display:grid;
+    grid-template-columns: 2fr 420px;
+    gap:25px;
+    align-items:start;
+}
+
+.payment-card{
+    position:sticky;
+    top:25px;
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="topbar">
+    <h1><i class="fas fa-coins"></i> Créditos</h1>
+    <a href="index.html"><i class="fas fa-arrow-left"></i> Volver</a>
+</div>
+
+<div class="container">
+
+    <!-- SALDO -->
+    <div class="balance">
+        <div>
+            <h2>Saldo Disponible</h2>
+            <h1>500 Créditos</h1>
+        </div>
+
+        <a href="asesorias.html" class="btn">
+            <i class="fas fa-briefcase"></i> Comprar Asesorías
+        </a>
+    </div>
+
+    <!-- GRID -->
+    <div class="grid">
+
+        <!-- PLANES -->
+        <div class="card">
+
+            <h3><i class="fas fa-cart-plus"></i> Comprar Más Créditos</h3>
+
+            <div class="plans">
+
+               <div class="plan">
+    <h4>Plan Básico</h4>
+    <p>100 créditos</p>
+    <div class="price">$199 MXN</div>
+    <a href="pago.html" class="btn">Comprar</a>
+
+    <div class="plan-details">
+        <h5>Incluye:</h5>
+        <ul>
+            <li>100 créditos instantáneos</li>
+            <li>1 diagnóstico empresarial</li>
+            <li>Soporte por correo</li>
+            <li>Vigencia 30 días</li>
+        </ul>
+    </div>
+</div>
+
+
+               <div class="plan">
+    <h4>Plan Empresarial</h4>
+    <p>300 créditos</p>
+    <div class="price">$499 MXN</div>
+    <a href="pago.html" class="btn">Comprar</a>
+
+    <div class="plan-details">
+        <h5>Incluye:</h5>
+        <ul>
+            <li>300 créditos</li>
+            <li>3 diagnósticos</li>
+            <li>Prioridad de soporte</li>
+            <li>Bono +20 créditos</li>
+        </ul>
+    </div>
+</div>
+
+
+                <div class="plan">
+    <h4>Plan Premium</h4>
+    <p>700 créditos</p>
+    <div class="price">$899 MXN</div>
+    <a href="pago.html" class="btn">Comprar</a>
+
+    <div class="plan-details">
+        <h5>Incluye:</h5>
+        <ul>
+            <li>700 créditos</li>
+            <li>Asesoría inicial gratis</li>
+            <li>Reportes premium</li>
+            <li>Bono +80 créditos</li>
+        </ul>
+    </div>
+</div>
+
+                <div class="plan">
+    <h4>Plan Corporativo</h4>
+    <p>1500 créditos</p>
+    <div class="price">$1,499 MXN</div>
+    <a href="pago.html" class="btn">Comprar</a>
+
+    <div class="plan-details">
+        <h5>Incluye:</h5>
+        <ul>
+            <li>1500 créditos</li>
+            <li>Consultoría empresarial</li>
+            <li>Soporte VIP</li>
+            <li>Bono +250 créditos</li>
+        </ul>
+    </div>
+</div>
+
+        </div>
+
+
+
+        <!-- FORMAS DE PAGO -->
+         <div class="card payment-card">
+
+        <h3><i class="fas fa-credit-card"></i> Formas de Pago</h3>
+
+        <div class="pay-item">
+            <i class="fas fa-credit-card"></i>
+            Tarjeta Débito / Crédito
+        </div>
+
+        <div class="pay-item">
+            <i class="fas fa-store"></i>
+            Pago en OXXO
+        </div>
+
+        <div class="pay-item">
+            <i class="fas fa-university"></i>
+            Transferencia Bancaria
+        </div>
+
+        <div class="pay-item">
+            <i class="fas fa-wallet"></i>
+            Mercado Pago
+        </div>
+
+        <div class="cta">
+            <h3>¿Necesitas Consultoría?</h3>
+            <p>Accede a nuestros servicios empresariales.</p>
+
+            <a href="asesorias.html">
+                Ver Asesorías
+            </a>
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
